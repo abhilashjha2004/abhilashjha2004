@@ -19,13 +19,29 @@
 ### 🌐 Connect with me:
 
 <p align="left">
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="blank">
+
+<a href="https://www.linkedin.com/in/abhilashjha20/" target="blank">
 <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
 </a>
+
 <a href="https://github.com/abhilashjha2004" target="blank">
 <img src="https://skillicons.dev/icons?i=github" height="40"/>
 </a>
+
+<a href="https://leetcode.com/u/abhilashjha2004/" target="blank">
+<img src="https://cdn.simpleicons.org/leetcode" height="40"/>
+</a>
+
+<a href="https://www.geeksforgeeks.org/profile/abhilashjha2004?tab=activity" target="blank">
+<img src="https://cdn.simpleicons.org/geeksforgeeks" height="40"/>
+</a>
+
+<a href="https://www.hackerrank.com/profile/abhilashjha2004" target="blank">
+<img src="https://cdn.simpleicons.org/hackerrank" height="40"/>
+</a>
+
 </p>
+
 
 ---
 
