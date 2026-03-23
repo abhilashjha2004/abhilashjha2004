@@ -12,7 +12,7 @@
 * 🎓 B.Tech CSE Student
 * 🌱 Currently learning **DevOps & Advanced Data Science**
 * 💡 Passionate about **MERN Stack & Data-driven systems**
-* 📫 Reach me: **[your-email@gmail.com](mailto:your-email@gmail.com)**
+* 📫 Reach me: **[abhilashjha2004@gmail.com](mailto:your-email@gmail.com)**
 
 ---
 
